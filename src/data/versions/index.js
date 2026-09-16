@@ -18,11 +18,13 @@ import { minecraft261 } from './minecraft-26.1';
 import { minecraft2611 } from './minecraft-26.1.1';
 import { minecraft2612 } from './minecraft-26.1.2';
 import { minecraft262 } from './minecraft-26.2';
+import { minecraft263 } from './minecraft-26.3';
 import { minecraft26w14a } from './minecraft-26w14a';
 
 
 // Export all versions as an array in correct chronological order
 export const allVersions = [
+  minecraft263,
   minecraft262,
   minecraft2612,
   minecraft2611,
@@ -48,6 +50,7 @@ export const allVersions = [
 
 // Export individual versions
 export {
+  minecraft263,
   minecraft262,
   minecraft2612,
   minecraft2611,
