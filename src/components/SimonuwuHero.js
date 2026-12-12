@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import DownloadMenu from './DownloadMenu';
 
 const SimonuwuHero = ({ onAchievement }) => {
   const [showEasterEgg, setShowEasterEgg] = useState(false);
@@ -57,12 +58,7 @@ const SimonuwuHero = ({ onAchievement }) => {
           >
             CurseForge
           </a>
-          <a
-            href="#download"
-            className="inline-flex items-center justify-center text-center bg-emerald-500 text-white font-extrabold text-lg uppercase tracking-wider py-4 px-10 rounded-xl transition-all duration-150 border-b-[4px] border-emerald-700 hover:bg-emerald-600 active:border-b-0 active:translate-y-1 active:shadow-inner shadow-md hover:shadow-lg focus:outline-none focus:ring-4 focus:ring-emerald-300 dark:bg-emerald-600 dark:border-emerald-800 dark:hover:bg-emerald-700 dark:focus:ring-emerald-900"
-          >
-            Descargar
-          </a>
+          <DownloadMenu />
           <a 
             href="https://modrinth.com/modpack/simonuwu-fabric-project/version/1.0.5a-1.21.8" 
             target="_blank" 
