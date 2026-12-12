@@ -1,7 +1,7 @@
 export const minecraft1215 = {
   version: '1.21.5',
   title: 'Spring to Life',
-  image: 'https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/game-updates/MCV_SpringDrop_DotNet_Blog_Editorial_1280x720.jpg',
+  image: 'https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/MC-Updates_Carousel-N-0_2025_Spring-to-Life_01_1000x563.jpg?imwidth=1200',
   releases: [
     {
       id: "60aT4Noc",
