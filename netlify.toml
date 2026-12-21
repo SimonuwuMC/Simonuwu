@@ -2,6 +2,10 @@
 command = "npm run build"
 publish = "build"
 
+[build.environment]
+NETLIFY_NEXT_PLUGIN_SKIP = "true"
+PUBLIC_URL = "/"
+
 [[redirects]]
 from = "/*"
 to = "/index.html"
@@ -15,6 +19,3 @@ X-Frame-Options = "DENY"
 X-XSS-Protection = "1; mode=block"
 X-Content-Type-Options = "nosniff"
 Referrer-Policy = "no-referrer"
-
-[[plugins]]
-package = "@netlify/plugin-nextjs"
