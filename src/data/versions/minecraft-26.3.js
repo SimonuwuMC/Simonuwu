@@ -10,7 +10,7 @@ export const minecraft263 = {
       changelog: "Nueva versión 1.0.4 para Minecraft 26.3 Wilderness Bound con todos los mods  agregados y optimizados",
       downloadUrl: "https://modrinth.com/modpack/simonuwu-fabric-project/version/1.0.4-26.3",
       curseforgeUrl: "https://www.curseforge.com/minecraft/modpacks/simonuwu-fabric-project/files/10655607",
-      isBeta: true  
+      isBeta: false
     },
     {
     id: "160jZ5Axm263",
