@@ -9,7 +9,7 @@ export const minecraft2612 = {
       date: "Dec 27, 2026",
       changelog: "Versión estable para Minecraft 26.1.2 con todos los mods actualizados y optimizados",
       downloadUrl: "https://modrinth.com/modpack/simonuwu-fabric-project/version/1.0.4-26.1.2",
-      curseforgeUrl: "",
+      curseforgeUrl: "https://www.curseforge.com/minecraft/modpacks/simonuwu-fabric-project/files/10654779",
       isBeta: false  
     },
     {
